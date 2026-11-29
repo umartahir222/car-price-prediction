@@ -39,6 +39,7 @@ car-price-prediction/
 ├── notebooks/
 │   └── car_price_prediction.ipynb
 └── README.md
+```
 
 ## Dataset
 
