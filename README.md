@@ -1,2 +1,27 @@
-# car-price-prediction
-Car price prediction using Linear Regression, Ridge Regression, and Lasso Regression with data preprocessing and exploratory data analysis.
+# Car Price Prediction
+
+## Overview
+This project explores car price prediction using machine learning.
+The goal is to predict the selling price of a car based on its
+features using regression models.
+
+## Models
+- Linear Regression
+- Ridge Regression
+- Lasso Regression
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## Project Workflow
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Preprocessing
+- Model Training
+- Model Evaluation
+- Model Comparison
