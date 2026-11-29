@@ -39,3 +39,11 @@ car-price-prediction/
 ├── notebooks/
 │   └── car_price_prediction.ipynb
 └── README.md
+
+## Dataset
+
+The dataset contains information about used cars, including features such as year, mileage, fuel type, transmission, engine specifications, and other vehicle attributes. These features were explored and processed to predict car selling prices.
+
+## Conclusion
+
+This project provided hands-on experience with data preprocessing, exploratory data analysis, and regression modeling. Linear Regression, Ridge Regression, and Lasso Regression were implemented and evaluated to understand their performance in predicting used car prices.
