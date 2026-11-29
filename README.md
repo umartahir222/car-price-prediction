@@ -29,3 +29,13 @@ features using regression models.
 ## Results
 
 The project compares Linear Regression, Ridge Regression, and Lasso Regression to evaluate their performance in predicting car selling prices.
+
+## Project Structure
+
+```text
+car-price-prediction/
+├── dataset/
+│   └── Car details v3.csv
+├── notebooks/
+│   └── car_price_prediction.ipynb
+└── README.md
