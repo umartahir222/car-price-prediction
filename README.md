@@ -25,3 +25,7 @@ features using regression models.
 - Model Training
 - Model Evaluation
 - Model Comparison
+
+## Results
+
+The project compares Linear Regression, Ridge Regression, and Lasso Regression to evaluate their performance in predicting car selling prices.
